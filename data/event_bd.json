@@ -1,0 +1,64 @@
+{
+  "updates": {
+    "items": [
+      {
+        "Title": "Too Hot To Freeze",
+        "Banner": "https://cdn.wildflamestudio.com/common/Local/IND/config/1400x700_TooHotToFreezeAnnouncement1223BD_en.jpg",
+        "Start": "1798087400",
+        "End": "1799186399"
+      },
+      {
+        "Title": "CS Map Pool Update",
+        "Banner": "https://cdn.wildflamestudio.com/common/Local/IND/config/336x580_CSMapPoolUpdates1221BD_en.jpg",
+        "Details": "Dear Survivors,\n\nTo give you more chances to enjoy the Winterland Frost Castle map, the following maps have been temporarily removed from the Bermuda Clash Squad map pool:\n\n- Hangar\n- Shipyard\n- Factory\n- Cape Town\n- Mars Electric\n\nThese maps will return after the Winterland event ends.\n\nThank you for your understanding, and enjoy Winterland Frost Castle!",
+        "Start": "1797840000",
+        "End": "1799186399"
+      }
+    ]
+  },
+  "events": {
+    "items": [
+      {
+        "Title": "Faded Wheel: SHERU BHAI BUNDLE**",
+        "Start": "1798408800",
+        "End": "1798495199",
+        "Link": "V2_chestId_49",
+        "Banner": "https://cdn.wildflamestudio.com/common/Local/IND/config/1750x1070_FadedWheelSHERUBHAIBUNDLESplash1224BD_en.jpg"
+      },
+      {
+        "Title": "Winterlands Royale: WINTERLANDS GLOO WALL X LOOT BOX X HORSE SKIN*",
+        "Start": "1798322400",
+        "End": "1798408799",
+        "Link": "V2_chestId_16",
+        "Banner": "https://cdn.wildflamestudio.com/common/Local/IND/config/1750x1070_WinterlandsRoyaleWINTERLANDSGLOOWALLXLOOTBOXXHORSESKINSplash1227BD_en.jpg"
+      },
+      {
+        "Title": "Faded Wheel: DAWN JUDGEMENT FINAL SHOT",
+        "Start": "1798495200",
+        "End": "1798581599",
+        "Link": "V2_chestId_19",
+        "Banner": "https://cdn.wildflamestudio.com/common/Local/IND/config/1750x1070_FadedWheelDAWNJUDGEMENTFINALSHOTSplash1229BD_en.jpg"
+      },
+      {
+        "Title": "[ALL] System Updates",
+        "Start": "1798408800",
+        "End": "1798495199",
+        "Link": "V2_category_10_groupID_105305",
+        "Banner": "https://cdn.wildflamestudio.com/common/Local/IND/config/1750x1070_SystemUpdatesSplash1228BD_en.jpg"
+      },
+      {
+        "Title": "[All] Too Hot To Freeze",
+        "Start": "1798322400",
+        "End": "1798408799",
+        "Banner": "https://cdn.wildflamestudio.com/common/Local/IND/config/1750x1070_TooHotToFreezeSplash1227BD_en.jpg"
+      },
+      {
+        "Title": "[ALL] CS UPDATES",
+        "Start": "1798495200",
+        "End": "1798581599",
+        "Link": "V2_category_10_groupID_105303",
+        "Banner": "https://cdn.wildflamestudio.com/common/Local/IND/config/1750x1070_CSUPDATESSplash1229BD_en.jpg"
+      }
+    ]
+  }
+}
