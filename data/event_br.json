@@ -1,0 +1,113 @@
+{
+  "updates": {
+    "items": [
+      {
+        "Title": "Resgate código aqui",
+        "Link": "https://reward.ff.garena.com/pt?access_token=<GARENA_TOKEN>",
+        "Start": "1737514800",
+        "End": "2054084399",
+        "LinkAlt": "https://reward.ff.garena.com/pt?access_token=<GARENA_TOKEN>"
+      },
+      {
+        "Title": "Reinado do Caos!",
+        "Banner": "https://cdn.wildflamestudio.com/common/OB56/BR/Admin_abuse_1400x700_J6BEV.jpg",
+        "Link": "https://www.instagram.com/freefirebr_oficial",
+        "Start": "1798081200",
+        "End": "1798685999",
+        "LinkAlt": "https://www.instagram.com/freefirebr_oficial"
+      },
+      {
+        "Title": "Questionário",
+        "Banner": "https://dl.dir.freefiremobile.com/common/OB39/US/Questionario0501_336x580_pt.jpg",
+        "Link": "https://ind.survey-site.com?fid=dec021fa795a37ae5c21e346583efc8b&access_token=<GARENA_TOKEN>&lang=<FF_LANGUAGE>&region=<FF_REGION>",
+        "Details": "Agradecemos seu apoio a Free Fire! Ajude-nos a fazer melhorias respondendo a este questionário. Analisaremos suas opiniões com cuidado. VAMOS COMEÇAR!",
+        "Start": "1798167600",
+        "End": "1798426799",
+        "LinkAlt": "https://ind.survey-site.com?fid=dec021fa795a37ae5c21e346583efc8b&access_token=<GARENA_TOKEN>&lang=<FF_LANGUAGE>&region=<FF_REGION>"
+      },
+      {
+        "Title": "Nova Temporada CS",
+        "Banner": "https://cdn.wildflamestudio.com/common/OB55/BR/CS_S40_1400x700_E2UQ1.jpg",
+        "Link": "V2_Team_1_Match_6_Map_1_Game_15",
+        "Start": "1796119200",
+        "End": "1798772399",
+        "LinkAlt": "V2_Team_1_Match_6_Map_1_Game_15"
+      },
+      {
+        "Title": "Anime do Free Fire!",
+        "Banner": "https://dl.dir.freefiremobile.com/common/OB54/BR/DAYBREAK_PV_1400x700_BR_pt.jpg",
+        "Link": "https://www.youtube.com/watch?v=LfOYwhivOSk",
+        "Start": "1788231600",
+        "End": "1798772399",
+        "LinkAlt": "https://www.youtube.com/watch?v=LfOYwhivOSk"
+      }
+    ]
+  },
+  "events": {
+    "items": [
+      {
+        "Title": "Admin abuse",
+        "Start": "1798570800",
+        "End": "1798574399",
+        "Link": "100652",
+        "Banner": "https://cdn.wildflamestudio.com/common/OB56/BR/Admin_abuse_1750x1070_TDB0D.jpg"
+      },
+      {
+        "Title": "PicPay x Free Fire",
+        "Start": "1798513200",
+        "End": "1798599599",
+        "Link": "https://marketing.marketing.picpay.com/kAIe/9hpiuyx7",
+        "Banner": "https://cdn.wildflamestudio.com/common/OB55/BR/PicPay_x_Free_Fire_1750x1070_9J3UT.jpg"
+      },
+      {
+        "Title": "Winterlands Final Shot + Backpack",
+        "Start": "1798426800",
+        "End": "1798513199",
+        "Link": "V2_drawShopId_560304",
+        "Banner": "https://cdn.wildflamestudio.com/common/OB56/BR/Winterlands_Final_Shot_Backpack_1750x1070_0HKCT.png"
+      },
+      {
+        "Title": "Winterlands Group Travel Emote",
+        "Start": "1798574400",
+        "End": "1798599599",
+        "Link": "V2_drawShopId_560303",
+        "Banner": "https://cdn.wildflamestudio.com/common/OB56/BR/Winterlands_Group_Travel_Emote_1750x1070_K2JUI.jpg"
+      },
+      {
+        "Title": "Winterlands Group Travel Emote",
+        "Start": "1798513200",
+        "End": "1798599599",
+        "Link": "V2_drawShopId_560303",
+        "Banner": "https://cdn.wildflamestudio.com/common/OB56/BR/Winterlands_Group_Travel_Emote_1750x1070_K2JUI.jpg"
+      },
+      {
+        "Title": "Winterlands Group Travel Emote",
+        "Start": "1798513200",
+        "End": "1798570799",
+        "Link": "V2_drawShopId_560303",
+        "Banner": "https://cdn.wildflamestudio.com/common/OB56/BR/Winterlands_Group_Travel_Emote_1750x1070_K2JUI.jpg"
+      },
+      {
+        "Title": "Winterlands Kingfisher",
+        "Start": "1798340400",
+        "End": "1798426799",
+        "Link": "V2_drawShopId_560102",
+        "Banner": "https://cdn.wildflamestudio.com/common/OB56/BR/Winterlands_Kingfisher_1750x1070_RMJW1.jpg"
+      },
+      {
+        "Title": "Winterlands Group Skydive + Katana",
+        "Start": "1798340400",
+        "End": "1798426799",
+        "Link": "V2_drawShopId_560302",
+        "Banner": "https://cdn.wildflamestudio.com/common/OB56/BR/Winterlands_Group_Skydive_Katana_1750x1070_KAT5P.jpg"
+      },
+      {
+        "Title": "Admin abuse",
+        "Start": "1798426800",
+        "End": "1798513199",
+        "Link": "100652",
+        "Banner": "https://cdn.wildflamestudio.com/common/OB56/BR/Admin_abuse_1750x1070_TDB0D.jpg"
+      }
+    ]
+  }
+}
