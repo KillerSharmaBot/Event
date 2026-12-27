@@ -1,0 +1,85 @@
+{
+  "updates": {
+    "items": [
+      {
+        "Title": "Личный Остров Комьюнити",
+        "Banner": "https://dl.dir.freefiremobile.com/common/Local/IND/config/craftlandcommunity_ru.png",
+        "Start": "1742158800",
+        "End": "4109086799",
+        "LinkAlt": "https://vk.com/club229722976"
+      },
+      {
+        "Title": "БЫСТРЫЕ КЛИПЫ, БОЛЬШИЕ ХИТЫ!",
+        "Banner": "https://dl.dir.freefiremobile.com/common/Local/IND/config/1400x700TT_ru.jpg",
+        "Start": "1742763600",
+        "End": "4109605199",
+        "LinkAlt": "https://www.tiktok.com/@freefirecis"
+      },
+      {
+        "Title": "СОГРЕВАЕТ В МОРОЗ",
+        "Banner": "https://cdn.wildflamestudio.com/common/Local/IND/config/TooHotToFreeze_1400x700_ru.jpg",
+        "Start": "1789538400",
+        "End": "1799197199"
+      },
+      {
+        "Title": "Обновление списка карт БО",
+        "Banner": "https://dl.dir.freefiremobile.com/common/Local/IND/config/NoticeRU_336x880_ru.jpg",
+        "Details": "Привет, Выжившие!\n\nЧтобы у вас было больше возможностей сыграть на карте Ледяного замка в Winterlands, следующие карты временно исключены из набора карт БО на Бермудах:\n\n- Ангар\n- Верфь\n- Фабрика\n- Кейп Таун\n- Марс Электрик\n\nЭти карты вернутся после завершения события Winterlands.\n\nСпасибо за понимание и приятной игры в Ледяном замке!",
+        "Start": "1797850800",
+        "End": "1799197199"
+      },
+      {
+        "Title": "НАБЛЮДАЙТЕ ЗА РАЗВИТИЕМ БИТВЫ",
+        "Banner": "https://dl.dir.freefiremobile.com/common/Local/IND/config/1400x700YT_ru.jpg",
+        "Start": "1742763600",
+        "End": "4109605199",
+        "LinkAlt": "https://www.youtube.com/@FreeFireRussia"
+      }
+    ]
+  },
+  "events": {
+    "items": [
+      {
+        "Title": "Faded Wheel: SHERU BHAI BUNDLE**",
+        "Start": "1798419600",
+        "End": "1798505999",
+        "Link": "V2_chestId_49",
+        "Banner": "https://dl.dir.freefiremobile.com/common/Local/IND/config/Faded_Wheel_SHERU_BHAI_BUNDLERU_1750x1070_A0J9FEHE_ru.jpg"
+      },
+      {
+        "Title": "Winterlands Royale: WINTERLANDS GLOO WALL X LOOT BOX X HORSE SKIN*",
+        "Start": "1798333200",
+        "End": "1798419599",
+        "Link": "V2_chestId_16",
+        "Banner": "https://dl.dir.freefiremobile.com/common/Local/IND/config/Winterlands_Royale_WINTERLANDS_GLOO_WALL_X_LOOT_BOX_X_HORSE_SKINRU_1750x1070_A1LK1M2E_ru.jpg"
+      },
+      {
+        "Title": "CS UPDATES",
+        "Start": "1798506000",
+        "End": "1798592399",
+        "Link": "V2_category_10_groupId_95997",
+        "Banner": "https://dl.dir.freefiremobile.com/common/Local/IND/config/1750x1070_CSUpdates1229RU_ru.jpg"
+      },
+      {
+        "Title": "Faded Wheel: DAWN JUDGEMENT FINAL SHOT",
+        "Start": "1798506000",
+        "End": "1798592399",
+        "Link": "V2_chestId_19",
+        "Banner": "https://dl.dir.freefiremobile.com/common/Local/IND/config/Faded_Wheel_DAWN_JUDGEMENT_FINAL_SHOTRU_1750x1070_A1I1I2TE_ru.jpg"
+      },
+      {
+        "Title": "Too Hot To Freeze",
+        "Start": "1798333200",
+        "End": "1798419599",
+        "Banner": "https://cdn.wildflamestudio.com/common/Local/IND/config/1750x1070_TooHotToFreeze1227RU_ru.jpg"
+      },
+      {
+        "Title": "SYSTEM UPDATES",
+        "Start": "1798419600",
+        "End": "1798505999",
+        "Link": "V2_category_10_groupId_95999",
+        "Banner": "https://cdn.wildflamestudio.com/common/Local/IND/config/1750x1070_SystemUpdates1228RU_ru.jpg"
+      }
+    ]
+  }
+}
