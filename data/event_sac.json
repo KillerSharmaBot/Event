@@ -1,0 +1,59 @@
+{
+  "updates": {
+    "items": [
+      {
+        "Title": "7 DÍAS DE SORPRESAS",
+        "Banner": "OB56/US/7diasdesorp9.png",
+        "Start": "1798081200",
+        "End": "1798426799",
+        "LinkAlt": "https://www.youtube.com/watch?v=I43uvDCG_PM"
+      }
+    ]
+  },
+  "events": {
+    "items": [
+      {
+        "Title": "Diamond Bonus",
+        "Start": "1798340400",
+        "End": "1798426799",
+        "Link": "V2_category_5_groupId_60800",
+        "Banner": "https://dl.dir.freefiremobile.com/common/OB55/US/GACDI8696_1750x1070.png"
+      },
+      {
+        "Title": "FW - Cannibal AC80 + AUG",
+        "Start": "1798426800",
+        "End": "1798527599",
+        "Link": "49",
+        "Banner": "https://dl.dir.freefiremobile.com/common/OB55/US/FADFW2012_1750x1070.png"
+      },
+      {
+        "Title": "DAU gifts",
+        "Start": "1798426800",
+        "End": "1798513199",
+        "Link": "V2_category_1_groupId_51137",
+        "Banner": "https://dl.dir.freefiremobile.com/common/OB55/US/WINSP2812_1750x1070.png"
+      },
+      {
+        "Title": "Legendary Bundle + Collections",
+        "Start": "1798340400",
+        "End": "1798426799",
+        "Link": "33",
+        "Banner": "https://dl.dir.freefiremobile.com/common/OB55/US/TOKLE2517_1750x1070.png"
+      },
+      {
+        "Title": "Legendary Bundle + Collections",
+        "Start": "1798513200",
+        "End": "1798599599",
+        "Link": "33",
+        "Banner": "https://dl.dir.freefiremobile.com/common/OB55/US/TOKLE2517_1750x1070.png"
+      },
+      {
+        "Title": "Dau Gifts",
+        "Start": "1798527600",
+        "End": "1798599599",
+        "Link": "V2_category_1_groupId_51138",
+        "Banner": "https://dl.dir.freefiremobile.com/common/OB55/US/BANSP2912_1750x1070.png"
+      }
+    ]
+  }
+}
